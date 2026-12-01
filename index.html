@@ -289,6 +289,7 @@
       color: #D9FAF4;
       font-size: clamp(14px, 3.8vw, 16px);
       font-weight: 500;
+      white-space: pre-line;
     }
 
     /* Toast Notification for Locked Days */
@@ -350,7 +351,6 @@
       <div class="main-content-box">
         <div class="calendar-title">DANI’s advent calendar</div>
         <div class="calendar-grid" id="calendar-grid"></div>
-        </div>
       </div>
     </div>
 
@@ -385,30 +385,30 @@
     // I-EDIT DITO ANG MESSAGE AT CLUE PARA SA BAWAT ARAW (DAY 1 HANGGANG DAY 24)
     // =========================================================================
     const adventContents = {
-      1:  { message: "Message for Day 1 goes here!", clue: "Clue for Day 1" },
-      2:  { message: "Message for Day 2 goes here!", clue: "Clue for Day 2" },
-      3:  { message: "Message for Day 3 goes here!", clue: "Clue for Day 3" },
-      4:  { message: "Message for Day 4 goes here!", clue: "Clue for Day 4" },
-      5:  { message: "Message for Day 5 goes here!", clue: "Clue for Day 5" },
-      6:  { message: "Message for Day 6 goes here!", clue: "Clue for Day 6" },
-      7:  { message: "Message for Day 7 goes here!", clue: "Clue for Day 7" },
-      8:  { message: "Message for Day 8 goes here!", clue: "Clue for Day 8" },
-      9:  { message: "Message for Day 9 goes here!", clue: "Clue for Day 9" },
-      10: { message: "Message for Day 10 goes here!", clue: "Clue for Day 10" },
-      11: { message: "Message for Day 11 goes here!", clue: "Clue for Day 11" },
-      12: { message: "Message for Day 12 goes here!", clue: "Clue for Day 12" },
-      13: { message: "Message for Day 13 goes here!", clue: "Clue for Day 13" },
-      14: { message: "Message for Day 14 goes here!", clue: "Clue for Day 14" },
-      15: { message: "Message for Day 15 goes here!", clue: "Clue for Day 15" },
-      16: { message: "Message for Day 16 goes here!", clue: "Clue for Day 16" },
-      17: { message: "Message for Day 17 goes here!", clue: "Clue for Day 17" },
-      18: { message: "Message for Day 18 goes here!", clue: "Clue for Day 18" },
-      19: { message: "Message for Day 19 goes here!", clue: "Clue for Day 19" },
-      20: { message: "Message for Day 20 goes here!", clue: "Clue for Day 20" },
-      21: { message: "Message for Day 21 goes here!", clue: "Clue for Day 21" },
-      22: { message: "Message for Day 22 goes here!", clue: "Clue for Day 22" },
-      23: { message: "Message for Day 23 goes here!", clue: "Clue for Day 23" },
-      24: { message: "Merry Christmas Eve, Dani! Message for Day 24 goes here!", clue: "Clue for Day 24" }
+      1:  { message: "It's the most wonderful time of the year! 🎄\n\nI hope these little surprises make u smile and add a little extra happiness to ur holiday. Enjoy every gift, and sana maging memorable ang Christmas mo this year. Enjoy unwrapping!", clue: "\n1. leader \n2. maknae" },
+      2:  { message: "Sana this Christmas gives u beautiful memories that u'll look back on with a smile! 😄", clue: "\n1. born in los angeles, california \n2. made the choreography for their song “flower”" },
+      3:  { message: "I hope u never run out of things to be excited about! 💫", clue: "\n1. 1004 \n2. main vocals" },
+      4:  { message: "Sana next year brings u closer to the dreams u've been working hard for! 💕", clue: "\n1. eldest 96 liner \n2. has a sister who is four years younger than him" },
+      5:  { message: "I hope u become gentler with urself. U deserve the same kindness u give to others! ❤️‍🩹", clue: "\n1. deepest voice in the group \n2. when life gives u ___________" },
+      6:  { message: "Thank u for making ordinary days a little more special! 🫰🏻", clue: "\n1. has the biggest hands \n2. a member of KMCA" },
+      7:  { message: "Wishing u nothing but good things this Christmas season! ✨", clue: "\n1. a tall kid with tan skin \n2. allergic to peanuts" },
+      8:  { message: "Stay happy, stay healthy, and keep shining! 🌟", clue: "\n1. bookkeu's dad \n2. 2 smallest members" },
+      9:  { message: "Never be afraid to dream big. There's still so much waiting for u out there! 💖", clue: "\n1. king arthur \n2. beagle king" },
+      10: { message: "Wishing u a holiday filled with good food, great company, and zero stress. 💗", clue: "\n1. resident tea enthusiast \n2. has the habit of shaking the camera" },
+      11: { message: "I hope this Christmas reminds u kung gaano ka ka-special and appreciated. U deserve all the good things in life! 🫶🏻", clue: "\n1. often cheats on games \n2. game cheater's favorite" },
+      12: { message: "Sana dumami pa reasons mo to smile, not just this Christmas but every single day. 😁", clue: "\n1. chinese actor \n2. sang south korea's national anthem at his audition" },
+      13: { message: "Whatever happened this year, always remember na making it this far is already something worth celebrating! 🎉", clue: "\n1. won best producer at the 2021 asia artist awards \n2. born in busan but raised in jeju" },
+      14: { message: "I hope ur Christmas is filled with everything u love and none of the things u don't! 💓", clue: "\n1. sang sunday morning at a pub live band in oakland \n2. middle school dropout" },
+      15: { message: "Sana alam mong appreciated ka, even in ways that aren't always expressed. Thank u for being u! 🫂", clue: "\n1. wears eyeglasses on a daily basis \n2. performance team leader" },
+      16: { message: "Whatever u're going through, I hope u remember na hindi ka nag-iisa! 💘", clue: "\n1. happy virus \n2. b-boying for 6 years" },
+      17: { message: "Here's to SEVENTEEN times more happiness and endless blessings in the coming year! 🥳", clue: "\n1. 2/3 of 95 line \n2. hip hop unit maknae \n3. big fan of michael jackson \n4. 1/2 of chinese line" },
+      18: { message: "Sana maging memorable ang holiday season mo, kahit through the simplest moments! ⭐", clue: "\n1. picheolin \n2. self producing idols" },
+      19: { message: "May all the kindness u've given return to u in the most unexpected ways! 🎁", clue: "\n1. mr. mic \n2. a harry potter fan" },
+      20: { message: "I hope u find happiness in the little things, even on days when everything feels overwhelming! ❤️‍🔥", clue: "\n1. plays the piano \n2. dance mentor on Idol Producer season 2" },
+      21: { message: "I hope u always find people who make u feel loved, accepted, and appreciated! 🌠", clue: "\n1. 1/2 of CxM \n2. doesn't like seafood" },
+      22: { message: "Sana hindi ka magsawang maging kind and genuine. The world needs more people like u! 😃", clue: "\n1. cleanest member \n2. 1/2 of 0218" },
+      23: { message: "Have a cozy Christmas and an amazing year ahead! 💞", clue: "\n1. vocal unit leader \n2. black belt in taekwondo" },
+      24: { message: "Merry Christmas! 🎄 \n\nNever forget na your existence makes someone's world a little brighter. Keep being u! I enjoyed doing this with u, btw <3", clue: "\n1. kkuma's dad \n2. plays the bass guitar" }
     };
 
     // Check kung naka-unlock na ang specific day
